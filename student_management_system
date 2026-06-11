@@ -1,0 +1,23 @@
+# Student Management System
+
+## Features
+- Login System
+- Add Student
+- View Students
+- Search Students
+- Update Students
+- Delete Students
+- Grade Calculation
+- Attendance Tracking
+- JSON Data Storage
+
+## Technologies Used
+- Python
+- JSON
+- GitHub
+
+## How to Run
+
+```bash
+python student_management.py
+```
